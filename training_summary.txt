@@ -1,0 +1,13 @@
+Bird Song Classification - Training Summary
+============================================================
+
+Number of classes: 5
+Training samples: 7590
+Validation samples: 813
+Test samples: 814
+
+Epochs trained: 30
+Best validation accuracy: 0.8856
+
+Final Test Accuracy: 0.8821 (88.21%)
+Final Test Loss: 0.3535
